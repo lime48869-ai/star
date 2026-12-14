@@ -1,0 +1,9 @@
+# Large toolchains, archives & intermediate caches
+tools/
+旧版归档*/
+*.zip
+*.tar.gz
+*.wav
+*.tmp
+__pycache__/
+*.pyc

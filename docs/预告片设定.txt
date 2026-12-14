@@ -1,0 +1,90 @@
+《星落之丘》1 分钟预告片（4 × 15s）
+
+第 1 段｜0–15s「七分钟的传说」
+- 0–5s 贴海面航拍，旧灯塔在丘顶，积雨云堆到天边，蝉鸣热浪，镜头缓推。
+- 5–10s 咖啡店窗内逆光，林汐背影画天空，笔尖有光斑；柜台小黑板写「潮汐流星雨 · 17 年一次 · 7 分钟」（文字后期加，别让 AI 生成字）。
+- 10–15s 公交进站，江澈背画夹下车，风把速写页吹散，一张灯塔星夜素描飘落，她的手伸进画面接住（慢镜停住）。
+- 旁白（林汐，轻声）：「七年前我们说，下次一起看。」
+- 音：海浪＋蝉鸣＋电流沙沙。黑场 0.5s。
+
+第 2 段｜15–30s「夏天」
+- 15–19s 沿海骑行，逆光，轮胎溅起水光。
+- 19–23s 分吃一支冰棍，两只手在同一根木棒上碰了一下，特写。
+- 23–26s 雨珠爬过咖啡店玻璃，窗外两个模糊人影在跑。
+- 26–30s 两本速写本并排摊开，同一页；指尖几乎相触。
+- 旁白：「那个夏天，天空很远，你很近。」｜字幕（小字）：潮见町，最后一个夏天。
+- 音：钢琴单音进入。
+
+第 3 段｜30–45s「告别」
+- 30–34s 冷蓝调；空站台，巴士尾灯开走，湿地倒影，特写。
+- 34–38s 她跑上湿石阶，他在雨里蹬车；交叉剪辑，始终差一步。
+- 38–42s 灯塔在雨幕里明灭，一束光横扫黑云。
+- 42–45s 他伸手没抓住，手停在雨里，特写。
+- 旁白（林汐，画外）：「不要说『以后』。」
+- 音：弦乐推进＋鼓点第一次出现 → 音乐骤停，只剩雨声与呼吸。
+
+第 4 段｜45–60s「星落」
+- 45–49s 云层裂开，流星雨倾泻，光轨密集；灯塔丘被染成银蓝。
+- 49–53s 两人喘着气站定，同时举起速写本——只给两幅画和两只手，不给脸。
+- 53–57s 两张画是同一座丘、同一片天：一本画于七年前，一本画于今夏。
+- 57–58.5s 镜头急升，流星铺满画面（生成镜头止于 58.5s）。
+- 58.5–60s 后期：落黑 → 字幕卡「那七分钟，你会说什么？」→ 片名《星落之丘》→ 海浪声收尾。
+- 音：全停，只剩雨声，收成一记钢琴尾音。
+
+
+英文生成 prompt（16 条，逐镜头）
+
+全局 negative：extra fingers, warped hands, text artifacts, logo, watermark, multiple faces in close-up, inconsistent character, modern buildings, lowres, camera jitter
+
+S1-1 ｜ 5s
+Low aerial shot skimming sea surface, old lighthouse on grassy hill, towering summer cumulonimbus at horizon, slow dolly-in, cicada heat haze, late-afternoon sun, palette #6E8CA8 / #F2C078
+
+S1-2 ｜ 5s
+Backlit seaside café interior, silhouette of Linxi — shoulder-length black hair, white cotton dress, canvas sketch bag — sketching the sky by the window, lens flare on pencil tip, floating dust motes, shallow depth of field, no face visible
+
+S1-3 ｜ 5s
+Bus arriving at coastal stop, Jiangche — short messy black hair, white tee under faded blue work shirt, sketchboard on back — stepping down, wind scattering loose pages, one page fluttering down, Linxi's hand (shoulder-length black hair, white cotton dress) entering frame to catch it, slow motion, no faces visible
+
+S2-1 ｜ 4s
+Backlit cycling along coastal road, Linxi (shoulder-length black hair, white cotton dress) and Jiangche (short messy black hair, white tee, faded blue work shirt), tire spray glinting, warm orange grade, lateral tracking shot, no faces visible
+
+S2-2 ｜ 4s
+Extreme close-up of two hands sharing one popsicle stick, fingers brushing, canvas sketch bag strap on the girl's wrist, faded blue work shirt sleeve on the boy's arm, sunlit, shallow focus
+
+S2-3 ｜ 3s
+Raindrops crawling down café window glass, two blurred figures running outside — one in a white cotton dress with shoulder-length hair, one in a faded blue work shirt — soft focus
+
+S2-4 ｜ 4s
+Two sketchbooks side by side on wooden table, same page, fingertips almost touching, canvas sketch bag and faded blue work shirt edge in frame, top-down shot
+
+S3-1 ｜ 4s
+Empty bus platform in cold blue rain, red taillights of departing bus, wet asphalt reflections
+
+S3-2 ｜ 4s
+Cross-cut: Linxi (shoulder-length black hair, white cotton dress) climbing wet stone steps, Jiangche (short messy black hair, white tee, faded blue work shirt) pedaling hard through downpour, always one step apart, handheld, cold blue #2B3A4A, no faces visible
+
+S3-3 ｜ 4s
+Lighthouse beam sweeping across black clouds and sea through rain veil, distant silhouette
+
+S3-4 ｜ 3s
+Close-up of a hand reaching into rain, grasping nothing, fingers frozen mid-air, soaked faded blue work shirt sleeve in frame
+
+S4-1 ｜ 4s
+Clouds splitting open, meteor shower pouring down, dense light trails, hill dyed silver-blue #C9D6E3, wide shot
+
+S4-2 ｜ 4s
+Two figures catching breath on hilltop, simultaneously raising sketchbooks — Linxi in white cotton dress with shoulder-length black hair, Jiangche in faded blue work shirt with short messy black hair — only books and hands visible, no faces, backlit silhouette
+
+S4-3 ｜ 4s
+Insert: two drawings of the same hill and same sky side by side, one aged seven years, one fresh
+
+S4-4 ｜ 1.5s
+Camera rising fast into meteor-filled sky, stars filling entire frame; generation ends at 58.5s, no text
+
+（生成镜头合计 58.5s，最后 1.5s 交后期。）
+
+
+后期添加（交给剪辑层，不喂生成工具）
+- 58.5s：落黑（生成镜头止于此）
+- 58.5–60s：字幕卡「那七分钟，你会说什么？」→ 片名《星落之丘》→ 海浪声收尾（从 58s 起约 2s）
+- 所有文字（小黑板、字幕、片名）一律后期加，生成 prompt 里已标 no text。
