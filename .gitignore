@@ -1,6 +1,8 @@
 # Large toolchains, archives & intermediate caches
 tools/
 旧版归档*/
+制作包*/
+_work/
 *.zip
 *.tar.gz
 *.wav

@@ -51,11 +51,10 @@ def find_perspective_coeffs(dst_pts, src_pts):
 
 def composite_s01_06(base_im: Image.Image) -> Image.Image:
     """Add subtle perspective-matched handwritten Chinese micro-text to the pale-yellow
-    sticky note and blank 8th accordion panel on S01_06A."""
+    sticky note and blank 8th accordion panel on S01_06."""
     out = base_im.copy().convert("RGBA")
 
     # 1. Pale-yellow sticky note (measured quad on 2560x1440):
-    # Top-left near (1715, 105), Top-right (1882, 165), Bottom-right (1800, 260), Bottom-left (1625, 195)
     note_w, note_h = 340, 260
     note_canvas = Image.new("RGBA", (note_w, note_h), (0, 0, 0, 0))
     nd = ImageDraw.Draw(note_canvas)
@@ -235,11 +234,23 @@ def main():
         im.save(out_p, "PNG")
         print("Saved:", name, im.size)
 
-    # S01-06 with crisp subtle 2K sticky note + accordion panel header
+    # S01-02B generated via Codex native image generator (3x hand-anatomy verified) -> 2K PNG
+    codex_02b = r"C:\Users\lime\.codex\generated_images\01a2750e-2cad-76a0-bd82-ab4c09d51f99\exec-83ef7c38-2e35-4e67-84f3-407f372f724a.png"
+    im2b = load_2k(codex_02b)
+    im2b.save(os.path.join(OUT_DIR, "S01_02B_end.png"), "PNG")
+    print("Saved: S01_02B_end.png", im2b.size)
+
+    # S01-06A & S01-06B (Codex native image generator) with crisp subtle 2K sticky note + accordion panel header
     im6_raw = load_2k(os.path.join(ART_DIR, "s01_06a_start_1796529032437.jpg"))
     im6_comp = composite_s01_06(im6_raw)
     im6_comp.save(os.path.join(OUT_DIR, "S01_06A_start.png"), "PNG")
     print("Saved: S01_06A_start.png", im6_comp.size)
+
+    codex_06b = r"C:\Users\lime\.codex\generated_images\01a274f4-568a-7610-80bc-6ca95af5927e\exec-aa1aa704-62d3-4a06-8ab6-7a52e0881061.png"
+    im6b_raw = load_2k(codex_06b)
+    im6b_comp = composite_s01_06(im6b_raw)
+    im6b_comp.save(os.path.join(OUT_DIR, "S01_06B_end.png"), "PNG")
+    print("Saved: S01_06B_end.png", im6b_comp.size)
 
     # S01-07 clean plate + 2K chalk typography + rack focus start/end
     im7_plate = load_2k(os.path.join(ART_DIR, "s01_07_plate_1796528785288.jpg"))
@@ -262,13 +273,8 @@ def main():
             "S01-02｜04.0–08.5s (4.5s)｜海风叩绿窗与硬纸杯垫稳窗",
             "青绿四格窗轻敲「叩、叩」· 林汐头不抬左手按停铅笔，抄对折杯垫塞紧窗缝",
             Image.open(os.path.join(OUT_DIR, "S01_02A_start.png")).convert("RGB"),
-            make_mode_badge_frame(
-                Image.open(os.path.join(OUT_DIR, "S01_02A_start.png")).convert("RGB"),
-                0.93, (1180, 820),
-                "首帧锁定 + 动作驱动（避免双帧手臂重影）",
-                "动态阶段由 S01_02A 单首帧自然演绎：左手按笔 → 塞入对折硬纸杯垫稳住绿窗缝",
-            ),
-            "开始帧 (Start · 2K锁定)", "动态模式说明 (First-Frame Locked)",
+            im2b,
+            "开始帧 (Start · 2K锁定)", "结束帧 (End · Codex生图双臂无误)",
         ),
         (
             "S01-03｜08.5–13.0s (4.5s)｜卡死薄荷绿台扇与冰柠檬杯贴颊",
@@ -295,12 +301,8 @@ def main():
             "S01-06｜22.5–27.0s (4.5s)｜左后肩俯视画云留白（对齐 A2）+ 八折页",
             "左歪松右白塔排云完毕、灯塔东北角刻意留白；桌右摊折页「08 窗前站」+ 8月22日便签",
             im6_comp,
-            make_mode_badge_frame(
-                im6_comp, 0.92, (1680, 680),
-                "首帧锁定 + 细微抬笔悬停驱动",
-                "动态阶段由 S01_06A 单首帧自然演绎：排完最后一缕云边 → 2B 笔尖轻巧悬停留白上方",
-            ),
-            "开始帧 (Start · 含2K便签/折页排版)", "动态推镜与抬笔预演 (First-Frame Locked)",
+            im6b_comp,
+            "开始帧 (Start · 排云尾笔)", "结束帧 (End · Codex生图悬停留白)",
         ),
         (
             "S01-07｜27.0–32.0s (5.0s)｜推进拉焦窗柱小黑板 + 大巴气刹声「嗤——」",
